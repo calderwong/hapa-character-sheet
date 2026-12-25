@@ -3,7 +3,7 @@
   "nodeId": "hapa-character-sheet",
   "name": "Hapa Character Sheet",
   "summary": "Professional resume, RPG character sheet, skill codex, portfolio brochure, media gallery, and lineage dossier over Hapa Second Brain.",
-  "status": "runtime_ready",
+  "status": "deprecated",
   "contractVersion": "hapa-protocol-node-v1",
   "visibilityDefault": "local_first",
   "owner": "Calder/CJ local Hapa workspace",

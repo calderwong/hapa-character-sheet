@@ -1,8 +1,14 @@
 # Hapa Character Sheet
 
+> [!WARNING]
+> **Deprecated on December 25, 2026.** This app is no longer developed. Please go to:
+>
+> - **[Living Resume](https://calderwong.github.io/hapa-living-resume/)**: Calder Wong's work, skills and history ([repository](https://github.com/calderwong/hapa-living-resume))
+> - **[Hapa Constellations](https://calderwong.github.io/hapa-ecosystem-flowcraft/Hapa-Constellations/)**: the map of Hapa, with the current character sheet and skill tree ([repository](https://github.com/calderwong/hapa-ecosystem-flowcraft))
+
 Hapa Character Sheet is a local-first portfolio and character-sheet app over Hapa Second Brain. It turns skills, node work, timelines, media, profile dossiers, board state, and evidence lineage into a game-style UI, CLI, loopback API, export packet, and Electron desktop shell.
 
-This repository is public by Calder's choice. The checked-in snapshot is Calder's own Character Sheet, with contact address and short excerpts from AI conversations. Raw Second Brain databases, local vaults, dependency folders, and app bundles are not part of the repo.
+This repository is public by Calder's choice. The checked-in snapshot is Calder's own Character Sheet of June 2026. It counts AI conversations and does not contain them. Raw Second Brain databases, local vaults, dependency folders, and app bundles are not part of the repo.
 
 ## What is included
 
@@ -44,6 +50,8 @@ export HAPA_SECOND_BRAIN_DB=/path/to/hapa_second_brain.db
 ./bin/hapa-character-sheet refresh --from-second-brain
 ```
 
+A refresh adds conversations to the snapshot. Do not commit a refreshed snapshot here.
+
 Optional local source paths used by the builder:
 
 - `HAPA_AVATAR_INDEX`
@@ -59,7 +67,7 @@ If an optional source is missing, the builder skips that enrichment and keeps th
 - `owner` visibility may expose local paths and full private projection details.
 - `public` and `agent` visibility redact local paths and limit raw history.
 - Raw `.db` files, Electron `node_modules`, generated `.app` bundles, and local launchers stay out of git.
-- Calder chose to publish this snapshot. Before publishing anybody else's sheet, export a public-only projection and leave owner-tier data out.
+- Calder chose to publish this snapshot, without the conversations. Before publishing anybody else's sheet, export a public-only projection and leave owner-tier data out.
 
 ## GitHub/doc registration
 
