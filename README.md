@@ -2,14 +2,14 @@
 
 Hapa Character Sheet is a local-first portfolio and character-sheet app over Hapa Second Brain. It turns skills, node work, timelines, media, profile dossiers, board state, and evidence lineage into a game-style UI, CLI, loopback API, export packet, and Electron desktop shell.
 
-This repository is private because the checked-in snapshot contains derived personal Character Sheet projection data. Raw Second Brain databases, local vaults, dependency folders, and app bundles are not part of the repo.
+This repository is public by Calder's choice. The checked-in snapshot is Calder's own Character Sheet, with contact address and short excerpts from AI conversations. Raw Second Brain databases, local vaults, dependency folders, and app bundles are not part of the repo.
 
 ## What is included
 
 - `hapa_character_sheet/`: Python runtime shared by the CLI and loopback API.
 - `bin/hapa-character-sheet`: local CLI entrypoint.
 - `outputs/hapa-character-sheet-prototype.html`: data-driven browser UI.
-- `outputs/hapa-character-sheet-data.json` and `outputs/hapa-character-sheet-data.js`: current private projection snapshot for local opening.
+- `outputs/hapa-character-sheet-data.json` and `outputs/hapa-character-sheet-data.js`: current snapshot for local opening.
 - `outputs/HAPA_CHARACTER_SHEET_*.md`: protocol, runtime, refresh, timeline, ranking, and profile-mining runbooks.
 - `outputs/hapa-character-sheet.manifest.json`: Hapa node manifest.
 - `outputs/hapa-character-sheet.openapi.json`: API contract draft.
@@ -37,7 +37,7 @@ npm start
 
 ## Refreshing data
 
-The current snapshot is checked in for private reproducibility. To rebuild it from a local Second Brain database:
+The current snapshot is checked in so that the sheet can be reproduced. To rebuild it from a local Second Brain database:
 
 ```bash
 export HAPA_SECOND_BRAIN_DB=/path/to/hapa_second_brain.db
@@ -59,7 +59,7 @@ If an optional source is missing, the builder skips that enrichment and keeps th
 - `owner` visibility may expose local paths and full private projection details.
 - `public` and `agent` visibility redact local paths and limit raw history.
 - Raw `.db` files, Electron `node_modules`, generated `.app` bundles, and local launchers stay out of git.
-- Before making this repository public, regenerate/export a public-only projection and remove owner-tier data snapshots.
+- Calder chose to publish this snapshot. Before publishing anybody else's sheet, export a public-only projection and leave owner-tier data out.
 
 ## GitHub/doc registration
 
